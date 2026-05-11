@@ -1,4 +1,4 @@
-# Supreme-Court-Sycophants
+# Supreme-Court-Sycophants - 6 of 9, racists, MAGA scum.
 Assholes nominated by DJT and other republican scum.
 
 1. John G. Roberts, Jr., Chief Justice of the United States,
